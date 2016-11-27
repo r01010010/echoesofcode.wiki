@@ -40,7 +40,7 @@ Lets see a couple of examples of plain states:
 ## Actions
 In redux changes on state need to be triggered by a kind of object called __actions__. 
 
-Actions are plain JavaScript objects. Actions must have a type property that indicates the type of action being performed
+Actions are plain JavaScript objects a `type` property which is, well, the identifier of the action.
 
 Example of an action:
 
@@ -51,7 +51,7 @@ Example of an action:
 ```
 
 ## Reducers
-The _predictable_ here means that the possible flow between states is predifined in what we call __reducers__. What means that there must be said somewhere (basically a simple JSON file or object) that to change from state A to state B is allowed, or that Action B can be performed only from states a and z (for example). __To do so the reducer (a pure function) takes the previous state and an action, and returns the next state.__
+The _predictable_ here means that the possible flow between states is predefined in what we call __reducers__. What means that there must be said somewhere that to change from state A to state B is allowed, or that Action B can be performed only from states a and z (for example). __To do so the reducer (a pure function) takes the previous state and an action, and returns the next state.__
 
 Here is a super simple example, where the state is just an integer that stores a counter!.
 
@@ -70,9 +70,7 @@ export default (state = 0, action) => {
 ### Remember!
 Reducers __must return always a NEW state__, not modify the old one. It must create a new one and return it. This is very important for avoiding collisions. 
 
-
 # How to use it?
-
 
 Basically there are 7 steps:
 
@@ -82,7 +80,7 @@ Basically there are 7 steps:
 1. Init a redux _`store`_ object and configure it with the reducer function.
 1. Events that could change state are handled by the redux store object method: __`store.dispatch`__, which accepts an action and internally will call the reducer
 1. Bind component props to redux state using __`store.getState()`__.
-1. Subscribe the redux `store` object to the render function, so every time there's a change in the state redux calls render.
+1. Subscribe the redux `store` object to the render function, so every time there's a change in the state, redux calls `render`.
 
 ## Example
 
