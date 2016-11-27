@@ -1,5 +1,5 @@
 # Redux 4 Reacters
-This post assumes you already know the basics of React. 
+This post assumes you already know the basics of React. If so, you will learn Redux in 15 minutes with this post. 
 
 Redux is a big step when having to develop and maintain a very rich web application at the front-end, like any "one single page" app of the modern days.
 
