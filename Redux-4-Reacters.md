@@ -21,7 +21,7 @@ So, in Redux:
 
 Redux is a __Predictable State Container__ library. What da heck does this mean? This means that state of your app is gonna be managed by an [state pattern](https://en.wikipedia.org/wiki/State_pattern), so basically there will be an object commonly called "store" and that all state handled before by the components will be now handled by redux.
 
-Lets see a couple of examples of a plain states:
+Lets see a couple of examples of plain states:
 
 ```js
 	// Most basic example ever:
