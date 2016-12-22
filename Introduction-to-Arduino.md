@@ -1,6 +1,6 @@
 # Introduction to Arduino
 
-So you have your first arduino. First of all, you need to understand a bunch of basic concepts. 
+This introduction assumes you know some basics in programming and what arduino is. If you've just bought your arduino and don't know where to start from, this is your guide!
 
 ## Concepts
 
