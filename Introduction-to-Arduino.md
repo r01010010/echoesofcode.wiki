@@ -1,6 +1,6 @@
 # Introduction to Arduino
 
-This introduction assumes you know some basics in programming and what arduino is. If you've just bought your arduino and don't know where to start from, this is your guide!
+This introduction assumes you know some basics in programming and what arduino is. If this is your case and you've just bought your Arduino and don't know where to start from, this is your guide!
 
 ## Concepts
 
